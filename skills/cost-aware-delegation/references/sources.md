@@ -1,0 +1,16 @@
+# Источники и применимость
+
+## Реализация Codex
+
+- Глобальное руководство и приоритет проектных файлов описаны в документации `AGENTS.md`. [Порядок обнаружения инструкций](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+- Нативные роли, наследование полномочий, приоритет фиксированных модели и усилия и ожидание описаны в руководстве Codex. Для параметров лимитов использована схема установленной версии `0.174.0-alpha.17`. Код загрузчика той же версии показывает обнаружение `.toml` в каталоге `agents` рядом с конфигурацией. [Субагенты](https://learn.chatgpt.com/docs/agent-configuration/subagents) · [Схема версии](https://raw.githubusercontent.com/openai/codex/rust-v0.174.0-alpha.17/codex-rs/core/config.schema.json) · [Загрузчик ролей](https://github.com/openai/codex/blob/rust-v0.174.0-alpha.17/codex-rs/agent-roles/src/loader.rs)
+- Формат `SKILL.md`, пользовательский каталог и постепенную загрузку справочных файлов подтверждают руководство по навыкам и открытая спецификация. [Навыки Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills) · [Agent Skills](https://agentskills.io/specification)
+- Практики контекста и кратких инструкций описаны в руководствах по Codex и GPT‑6 Astra. Примеры мультиагентности Responses API иллюстрируют общие компромиссы. Схему CLI определяют его собственная документация и код. [Codex Prompting Guide](https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide) · [Rethinking skills and prompts](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra) · [Responses API](https://developers.openai.com/api/docs/guides/responses-multi-agent)
+
+## Основания для маршрутизации
+
+- Узкое поручение, изоляция промежуточного контекста и выборочная делегация мотивированы результатами конкретных экспериментальных установок. [Delegent, 24.11.2026](https://arxiv.org/abs/2611.33098) · [Training-Free Delegation, 01.12.2026](https://arxiv.org/abs/2612.02273) · [Effective Context Engineering](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- Параллельность полезна при независимых направлениях. Сравнения при ограниченном бюджете и накладные расходы субагентов зависят от задачи, модели и среды. [When Are Parallel Subagents Effective for Coding?, 25.11.2026](https://arxiv.org/abs/2611.33893) · [HarnessTax, 03.12.2026](https://arxiv.org/abs/2612.05657) · [Anthropic Multi-Agent Research System](https://www.anthropic.com/research/multi-agent-research-system)
+- Эскалация после диагностики опирается на общий принцип каскада. Работы измеряют другие конфигурации, включая открытые модели, обученные маршрутизаторы и автоматические стратегии. Здесь маршрутизацию выполняют действующие инструкции и нативный Codex. [Timeout Cascades, 18.11.2026](https://arxiv.org/abs/2611.24324) · [System Optimizations for Cost-Efficient Agent Harnesses, 09.11.2026](https://arxiv.org/abs/2611.12122) · [RouteLLM](https://arxiv.org/abs/2406.18665) · [FrugalGPT](https://arxiv.org/abs/2305.05176)
+
+Экономию для этого ПК можно установить только по фактическим задачам и их стоимости. Здесь использованы качественные принципы. Локальные бенчмарки и измерения расходов в установку не входят.

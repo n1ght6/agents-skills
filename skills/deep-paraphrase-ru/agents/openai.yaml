@@ -1,0 +1,5 @@
+interface:
+  display_name: "Русская редактура"
+  short_description: "Перестройка аргумента и проверка точности новой версии"
+policy:
+  allow_implicit_invocation: false

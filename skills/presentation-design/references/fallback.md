@@ -1,0 +1,2 @@
+# Fallback for partial installs
+If a support skill is missing, use the built-in storyboard and rendered checks. For an original deck: pick an audience-appropriate concept, define a consistent grid, fonts, palette, motif and chart treatment, select layouts by meaning (hero, split, chart focus, comparison, process, appendix), prototype representative slides when warranted, and inspect actual final images. Report the absent library; no automatic download or silent substitution. Install the full presentation group later if authorized.

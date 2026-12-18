@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "hero-type",
+    "name": "Large premise",
+    "tags": [
+      "opening"
+    ],
+    "use": "Short thesis or provocative question",
+    "avoid": "A sentence, no paragraph",
+    "slots": [
+      {
+        "role": "title",
+        "x": 7,
+        "y": 22,
+        "w": 82,
+        "h": 43
+      },
+      {
+        "role": "subtitle",
+        "x": 8,
+        "y": 73,
+        "w": 55,
+        "h": 12
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "hero-object",
+    "name": "Object hero",
+    "tags": [
+      "opening",
+      "product"
+    ],
+    "use": "Product, instrument or model as central visual",
+    "avoid": "Need a strong real image or illustration",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 13,
+        "w": 39,
+        "h": 35
+      },
+      {
+        "role": "visual",
+        "x": 48,
+        "y": 5,
+        "w": 47,
+        "h": 82
+      },
+      {
+        "role": "caption",
+        "x": 50,
+        "y": 89,
+        "w": 43,
+        "h": 5
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "full-bleed",
+    "name": "Full bleed visual",
+    "tags": [
+      "opening",
+      "image"
+    ],
+    "use": "Scene or concept with usable negative space",
+    "avoid": "Do not hide important visual or flatten text",
+    "slots": [
+      {
+        "role": "visual",
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 100
+      },
+      {
+        "role": "title",
+        "x": 7,
+        "y": 63,
+        "w": 59,
+        "h": 23
+      },
+      {
+        "role": "caption",
+        "x": 7,
+        "y": 91,
+        "w": 60,
+        "h": 4
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified.",
+    "allowed_overlaps": [
+      [
+        "visual",
+        "title"
+      ],
+      [
+        "visual",
+        "caption"
+      ],
+      [
+        "visual",
+        "source"
+      ]
+    ]
+  },
+  {
+    "id": "chapter-index",
+    "name": "Chapter index",
+    "tags": [
+      "section"
+    ],
+    "use": "Numbered transition with one short idea",
+    "avoid": "No detail dump",
+    "slots": [
+      {
+        "role": "index",
+        "x": 5,
+        "y": 18,
+        "w": 40,
+        "h": 65
+      },
+      {
+        "role": "title",
+        "x": 49,
+        "y": 32,
+        "w": 44,
+        "h": 30
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "section-silence",
+    "name": "Quiet reset",
+    "tags": [
+      "section"
+    ],
+    "use": "Short chapter divider and a single rule",
+    "avoid": "Not for critical evidence",
+    "slots": [
+      {
+        "role": "title",
+        "x": 13,
+        "y": 36,
+        "w": 74,
+        "h": 25
+      },
+      {
+        "role": "caption",
+        "x": 13,
+        "y": 67,
+        "w": 60,
+        "h": 8
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "editorial-split",
+    "name": "Editorial split",
+    "tags": [
+      "explain",
+      "image"
+    ],
+    "use": "One claim and illustrative proof",
+    "avoid": "Avoid forcing equal columns",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 14
+      },
+      {
+        "role": "body",
+        "x": 6,
+        "y": 29,
+        "w": 39,
+        "h": 51
+      },
+      {
+        "role": "visual",
+        "x": 50,
+        "y": 26,
+        "w": 44,
+        "h": 58
+      },
+      {
+        "role": "caption",
+        "x": 50,
+        "y": 87,
+        "w": 44,
+        "h": 6
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "reverse-split",
+    "name": "Reverse editorial",
+    "tags": [
+      "explain",
+      "image"
+    ],
+    "use": "Visual first, explanation second",
+    "avoid": "Do not mirror simply for novelty",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 14
+      },
+      {
+        "role": "visual",
+        "x": 6,
+        "y": 26,
+        "w": 48,
+        "h": 58
+      },
+      {
+        "role": "body",
+        "x": 59,
+        "y": 28,
+        "w": 35,
+        "h": 53
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 87,
+        "w": 48,
+        "h": 6
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "image-band",
+    "name": "Panoramic evidence",
+    "tags": [
+      "image",
+      "story"
+    ],
+    "use": "Landscape, scene, timeline photo with caption",
+    "avoid": "Use only if crop preserves meaning",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual",
+        "x": 6,
+        "y": 26,
+        "w": 88,
+        "h": 47
+      },
+      {
+        "role": "body",
+        "x": 6,
+        "y": 78,
+        "w": 88,
+        "h": 14
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "image-triptych",
+    "name": "Three-image sequence",
+    "tags": [
+      "comparison",
+      "image"
+    ],
+    "use": "Three equivalent stages or examples",
+    "avoid": "Not three unrelated decorative photos",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual1",
+        "x": 6,
+        "y": 29,
+        "w": 28,
+        "h": 46
+      },
+      {
+        "role": "visual2",
+        "x": 36,
+        "y": 29,
+        "w": 28,
+        "h": 46
+      },
+      {
+        "role": "visual3",
+        "x": 66,
+        "y": 29,
+        "w": 28,
+        "h": 46
+      },
+      {
+        "role": "caption1",
+        "x": 6,
+        "y": 79,
+        "w": 28,
+        "h": 12
+      },
+      {
+        "role": "caption2",
+        "x": 36,
+        "y": 79,
+        "w": 28,
+        "h": 12
+      },
+      {
+        "role": "caption3",
+        "x": 66,
+        "y": 79,
+        "w": 28,
+        "h": 12
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "image-detail",
+    "name": "Image and detail inset",
+    "tags": [
+      "explain",
+      "image"
+    ],
+    "use": "Whole object plus magnified relevant detail",
+    "avoid": "Avoid misleading crop scale",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual1",
+        "x": 6,
+        "y": 26,
+        "w": 55,
+        "h": 61
+      },
+      {
+        "role": "visual2",
+        "x": 66,
+        "y": 28,
+        "w": 28,
+        "h": 36
+      },
+      {
+        "role": "caption",
+        "x": 66,
+        "y": 70,
+        "w": 28,
+        "h": 18
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "annotated-figure",
+    "name": "Annotated figure",
+    "tags": [
+      "explain",
+      "research"
+    ],
+    "use": "One mechanism with labels and callouts",
+    "avoid": "Leader lines must refer to real parts",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual",
+        "x": 21,
+        "y": 25,
+        "w": 58,
+        "h": 65
+      },
+      {
+        "role": "notes1",
+        "x": 5,
+        "y": 32,
+        "w": 15,
+        "h": 43
+      },
+      {
+        "role": "notes2",
+        "x": 81,
+        "y": 32,
+        "w": 14,
+        "h": 43
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "big-number",
+    "name": "Big number and proof",
+    "tags": [
+      "data",
+      "metric"
+    ],
+    "use": "One metric, unit and contextual baseline",
+    "avoid": "No invented numerical comparison",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "metric",
+        "x": 6,
+        "y": 25,
+        "w": 51,
+        "h": 43
+      },
+      {
+        "role": "body",
+        "x": 7,
+        "y": 71,
+        "w": 49,
+        "h": 17
+      },
+      {
+        "role": "visual",
+        "x": 62,
+        "y": 29,
+        "w": 32,
+        "h": 56
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "metric-duel",
+    "name": "Metric duel",
+    "tags": [
+      "data",
+      "comparison"
+    ],
+    "use": "Two comparable measurements",
+    "avoid": "Same units, denominator and time window",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "metric1",
+        "x": 7,
+        "y": 29,
+        "w": 39,
+        "h": 40
+      },
+      {
+        "role": "metric2",
+        "x": 54,
+        "y": 29,
+        "w": 39,
+        "h": 40
+      },
+      {
+        "role": "caption1",
+        "x": 7,
+        "y": 73,
+        "w": 39,
+        "h": 15
+      },
+      {
+        "role": "caption2",
+        "x": 54,
+        "y": 73,
+        "w": 39,
+        "h": 15
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "metric-strip",
+    "name": "Metric strip",
+    "tags": [
+      "data",
+      "summary"
+    ],
+    "use": "3–4 directly comparable headline metrics",
+    "avoid": "No dashboard if one metric suffices",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "metric1",
+        "x": 6,
+        "y": 36,
+        "w": 20,
+        "h": 36
+      },
+      {
+        "role": "metric2",
+        "x": 29,
+        "y": 36,
+        "w": 20,
+        "h": 36
+      },
+      {
+        "role": "metric3",
+        "x": 52,
+        "y": 36,
+        "w": 20,
+        "h": 36
+      },
+      {
+        "role": "metric4",
+        "x": 75,
+        "y": 36,
+        "w": 19,
+        "h": 36
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 79,
+        "w": 88,
+        "h": 11
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "chart-focus",
+    "name": "Chart focus",
+    "tags": [
+      "data",
+      "chart"
+    ],
+    "use": "Main analytical evidence with takeaway",
+    "avoid": "Never use fake data",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "chart",
+        "x": 6,
+        "y": 25,
+        "w": 67,
+        "h": 64
+      },
+      {
+        "role": "body",
+        "x": 78,
+        "y": 30,
+        "w": 16,
+        "h": 50
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "chart-wide",
+    "name": "Wide time series",
+    "tags": [
+      "data",
+      "chart"
+    ],
+    "use": "Trend with dense x-axis or many points",
+    "avoid": "Avoid gratuitous series",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "chart",
+        "x": 6,
+        "y": 25,
+        "w": 88,
+        "h": 56
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 85,
+        "w": 88,
+        "h": 9
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "small-multiples",
+    "name": "Small multiples",
+    "tags": [
+      "data",
+      "comparison"
+    ],
+    "use": "Same encoding, groups or time periods",
+    "avoid": "Use consistent scales or clearly note differences",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "chart1",
+        "x": 6,
+        "y": 26,
+        "w": 42,
+        "h": 29
+      },
+      {
+        "role": "chart2",
+        "x": 52,
+        "y": 26,
+        "w": 42,
+        "h": 29
+      },
+      {
+        "role": "chart3",
+        "x": 6,
+        "y": 60,
+        "w": 42,
+        "h": 29
+      },
+      {
+        "role": "chart4",
+        "x": 52,
+        "y": 60,
+        "w": 42,
+        "h": 29
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "scatter-explainer",
+    "name": "Scatter plus annotation",
+    "tags": [
+      "data",
+      "research"
+    ],
+    "use": "Correlation, outliers or clusters",
+    "avoid": "Do not imply causation",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "chart",
+        "x": 6,
+        "y": 25,
+        "w": 62,
+        "h": 64
+      },
+      {
+        "role": "body",
+        "x": 73,
+        "y": 28,
+        "w": 21,
+        "h": 56
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "waterfall",
+    "name": "Waterfall evidence",
+    "tags": [
+      "data",
+      "finance"
+    ],
+    "use": "Additive contributions to total",
+    "avoid": "Verify arithmetic and sign",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "chart",
+        "x": 6,
+        "y": 25,
+        "w": 88,
+        "h": 55
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 84,
+        "w": 88,
+        "h": 10
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "ranked-bars",
+    "name": "Ranked bars",
+    "tags": [
+      "data",
+      "comparison"
+    ],
+    "use": "Categories ordered by meaningful measure",
+    "avoid": "Use zero baseline for lengths unless explicit exception",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "chart",
+        "x": 6,
+        "y": 25,
+        "w": 64,
+        "h": 64
+      },
+      {
+        "role": "body",
+        "x": 75,
+        "y": 31,
+        "w": 19,
+        "h": 52
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "before-after",
+    "name": "Before/after",
+    "tags": [
+      "comparison",
+      "image"
+    ],
+    "use": "Comparable state, model outputs or workflow",
+    "avoid": "Keep same scale and examples",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual1",
+        "x": 6,
+        "y": 28,
+        "w": 42,
+        "h": 49
+      },
+      {
+        "role": "visual2",
+        "x": 52,
+        "y": 28,
+        "w": 42,
+        "h": 49
+      },
+      {
+        "role": "caption1",
+        "x": 6,
+        "y": 81,
+        "w": 42,
+        "h": 11
+      },
+      {
+        "role": "caption2",
+        "x": 52,
+        "y": 81,
+        "w": 42,
+        "h": 11
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "comparison-table",
+    "name": "Comparison table",
+    "tags": [
+      "comparison",
+      "data"
+    ],
+    "use": "Options across common attributes",
+    "avoid": "Don't omit adverse criteria",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "table",
+        "x": 6,
+        "y": 26,
+        "w": 88,
+        "h": 58
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 88,
+        "w": 88,
+        "h": 6
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "two-arguments",
+    "name": "Two arguments",
+    "tags": [
+      "comparison"
+    ],
+    "use": "Tradeoff with parallel structure",
+    "avoid": "Not a false equivalence",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "body1",
+        "x": 6,
+        "y": 29,
+        "w": 41,
+        "h": 57
+      },
+      {
+        "role": "body2",
+        "x": 53,
+        "y": 29,
+        "w": 41,
+        "h": 57
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "three-options",
+    "name": "Three options",
+    "tags": [
+      "comparison",
+      "strategy"
+    ],
+    "use": "Comparable alternatives with recommendation",
+    "avoid": "Avoid equal visual weight if one is selected",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "body1",
+        "x": 6,
+        "y": 28,
+        "w": 28,
+        "h": 58
+      },
+      {
+        "role": "body2",
+        "x": 36,
+        "y": 28,
+        "w": 28,
+        "h": 58
+      },
+      {
+        "role": "body3",
+        "x": 66,
+        "y": 28,
+        "w": 28,
+        "h": 58
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "matrix-2x2",
+    "name": "Two-axis matrix",
+    "tags": [
+      "strategy",
+      "data"
+    ],
+    "use": "Qualitative positioning with explicit axes",
+    "avoid": "Do not invent coordinates or thresholds",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "chart",
+        "x": 7,
+        "y": 27,
+        "w": 64,
+        "h": 61
+      },
+      {
+        "role": "body",
+        "x": 76,
+        "y": 28,
+        "w": 18,
+        "h": 57
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "process-horizontal",
+    "name": "Horizontal process",
+    "tags": [
+      "process",
+      "engineering"
+    ],
+    "use": "Three or four ordered stages",
+    "avoid": "Arrows reflect direction not decoration",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 29,
+        "w": 88,
+        "h": 45
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 79,
+        "w": 88,
+        "h": 12
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "process-vertical",
+    "name": "Vertical sequence",
+    "tags": [
+      "process",
+      "tutorial"
+    ],
+    "use": "Ordered steps with explanation",
+    "avoid": "Use if order matters",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 26,
+        "w": 38,
+        "h": 64
+      },
+      {
+        "role": "body",
+        "x": 49,
+        "y": 26,
+        "w": 45,
+        "h": 64
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "swimlanes",
+    "name": "Swimlanes",
+    "tags": [
+      "process",
+      "architecture"
+    ],
+    "use": "Responsibility or actor boundaries",
+    "avoid": "Do not mix data flow and ownership",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 25,
+        "w": 88,
+        "h": 63
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 90,
+        "w": 88,
+        "h": 5
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "architecture-map",
+    "name": "Architecture map",
+    "tags": [
+      "architecture",
+      "engineering"
+    ],
+    "use": "Components and interfaces, boundaries",
+    "avoid": "Label flow types and uncertainty",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 25,
+        "w": 88,
+        "h": 64
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "hierarchy-tree",
+    "name": "Hierarchy tree",
+    "tags": [
+      "architecture",
+      "explain"
+    ],
+    "use": "Real nested hierarchy",
+    "avoid": "Not for arbitrary networks",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 26,
+        "w": 68,
+        "h": 61
+      },
+      {
+        "role": "body",
+        "x": 78,
+        "y": 30,
+        "w": 16,
+        "h": 54
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "decision-tree",
+    "name": "Decision tree",
+    "tags": [
+      "process",
+      "strategy"
+    ],
+    "use": "Branching criteria or algorithm",
+    "avoid": "Use named branches and outcomes",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 26,
+        "w": 88,
+        "h": 61
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 90,
+        "w": 88,
+        "h": 5
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "network-map",
+    "name": "Network map",
+    "tags": [
+      "architecture",
+      "research"
+    ],
+    "use": "Nonhierarchical dependencies",
+    "avoid": "No spaghetti; filter to key nodes",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 26,
+        "w": 68,
+        "h": 62
+      },
+      {
+        "role": "body",
+        "x": 78,
+        "y": 32,
+        "w": 16,
+        "h": 51
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "timeline",
+    "name": "Chronological timeline",
+    "tags": [
+      "timeline",
+      "history"
+    ],
+    "use": "Milestones with known time relationships",
+    "avoid": "Don't imply equal intervals unless shown",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 27,
+        "w": 88,
+        "h": 58
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 88,
+        "w": 88,
+        "h": 7
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "roadmap",
+    "name": "Roadmap bands",
+    "tags": [
+      "timeline",
+      "strategy"
+    ],
+    "use": "Parallel workstreams across periods",
+    "avoid": "Separate committed and proposed dates",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 26,
+        "w": 88,
+        "h": 62
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "story-quote",
+    "name": "Quotation focus",
+    "tags": [
+      "story"
+    ],
+    "use": "Short exact quotation with attribution",
+    "avoid": "No fabricated quote",
+    "slots": [
+      {
+        "role": "quote",
+        "x": 12,
+        "y": 25,
+        "w": 76,
+        "h": 45
+      },
+      {
+        "role": "caption",
+        "x": 12,
+        "y": 75,
+        "w": 68,
+        "h": 12
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "case-study",
+    "name": "Case study",
+    "tags": [
+      "story",
+      "evidence"
+    ],
+    "use": "Context, intervention, result and proof",
+    "avoid": "Mark illustrative vs measured results",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual",
+        "x": 6,
+        "y": 26,
+        "w": 44,
+        "h": 59
+      },
+      {
+        "role": "body",
+        "x": 55,
+        "y": 26,
+        "w": 39,
+        "h": 59
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 88,
+        "w": 88,
+        "h": 7
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "problem-solution",
+    "name": "Problem to solution",
+    "tags": [
+      "story",
+      "strategy"
+    ],
+    "use": "Clear tension and intervention",
+    "avoid": "Avoid invented pain points",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "body1",
+        "x": 6,
+        "y": 29,
+        "w": 37,
+        "h": 56
+      },
+      {
+        "role": "diagram",
+        "x": 46,
+        "y": 41,
+        "w": 8,
+        "h": 15
+      },
+      {
+        "role": "body2",
+        "x": 57,
+        "y": 29,
+        "w": 37,
+        "h": 56
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "method-results",
+    "name": "Method and results",
+    "tags": [
+      "research",
+      "data"
+    ],
+    "use": "Experiment procedure and observed outcome",
+    "avoid": "Show uncertainty where relevant",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "diagram",
+        "x": 6,
+        "y": 27,
+        "w": 41,
+        "h": 54
+      },
+      {
+        "role": "chart",
+        "x": 52,
+        "y": 27,
+        "w": 42,
+        "h": 54
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 85,
+        "w": 88,
+        "h": 10
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "ablation",
+    "name": "Ablation panel",
+    "tags": [
+      "research",
+      "data"
+    ],
+    "use": "Controlled experimental variants",
+    "avoid": "State protocol, seed and metric caveats",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "table",
+        "x": 6,
+        "y": 25,
+        "w": 62,
+        "h": 60
+      },
+      {
+        "role": "body",
+        "x": 73,
+        "y": 28,
+        "w": 21,
+        "h": 55
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 88,
+        "w": 88,
+        "h": 6
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "qualitative-grid",
+    "name": "Qualitative grid",
+    "tags": [
+      "research",
+      "image"
+    ],
+    "use": "Aligned CV examples and consistent labels",
+    "avoid": "No cherry-picking disguised as representative",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual1",
+        "x": 6,
+        "y": 27,
+        "w": 28,
+        "h": 27
+      },
+      {
+        "role": "visual2",
+        "x": 36,
+        "y": 27,
+        "w": 28,
+        "h": 27
+      },
+      {
+        "role": "visual3",
+        "x": 66,
+        "y": 27,
+        "w": 28,
+        "h": 27
+      },
+      {
+        "role": "visual4",
+        "x": 6,
+        "y": 58,
+        "w": 28,
+        "h": 27
+      },
+      {
+        "role": "visual5",
+        "x": 36,
+        "y": 58,
+        "w": 28,
+        "h": 27
+      },
+      {
+        "role": "visual6",
+        "x": 66,
+        "y": 58,
+        "w": 28,
+        "h": 27
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 89,
+        "w": 88,
+        "h": 6
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "code-explain",
+    "name": "Code and explanation",
+    "tags": [
+      "technical",
+      "explain"
+    ],
+    "use": "Minimal real code snippet with annotations",
+    "avoid": "Avoid screenshot-only code when editable requested",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "code",
+        "x": 6,
+        "y": 26,
+        "w": 55,
+        "h": 60
+      },
+      {
+        "role": "body",
+        "x": 66,
+        "y": 29,
+        "w": 28,
+        "h": 55
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "formula-focus",
+    "name": "Formula focus",
+    "tags": [
+      "research",
+      "explain"
+    ],
+    "use": "Equation plus definitions and interpretation",
+    "avoid": "Verify notation and dimensions",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "formula",
+        "x": 8,
+        "y": 27,
+        "w": 84,
+        "h": 27
+      },
+      {
+        "role": "body",
+        "x": 8,
+        "y": 60,
+        "w": 84,
+        "h": 28
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "bento-semantic",
+    "name": "Asymmetric evidence mosaic",
+    "tags": [
+      "summary"
+    ],
+    "use": "Independent but related evidence with clear priority",
+    "avoid": "Not a default dashboard for every slide",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "visual",
+        "x": 6,
+        "y": 26,
+        "w": 52,
+        "h": 60
+      },
+      {
+        "role": "body1",
+        "x": 62,
+        "y": 26,
+        "w": 32,
+        "h": 27
+      },
+      {
+        "role": "body2",
+        "x": 62,
+        "y": 57,
+        "w": 32,
+        "h": 29
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "agenda-map",
+    "name": "Agenda map",
+    "tags": [
+      "opening",
+      "summary"
+    ],
+    "use": "Explicit learning or decision sequence",
+    "avoid": "Avoid table of contents when unnecessary",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "body",
+        "x": 6,
+        "y": 26,
+        "w": 88,
+        "h": 62
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "recommendation",
+    "name": "Recommendation",
+    "tags": [
+      "closing",
+      "strategy"
+    ],
+    "use": "Decision and supporting rationale",
+    "avoid": "No unsupported certainty",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 12,
+        "w": 88,
+        "h": 23
+      },
+      {
+        "role": "body",
+        "x": 6,
+        "y": 42,
+        "w": 53,
+        "h": 43
+      },
+      {
+        "role": "metric",
+        "x": 65,
+        "y": 43,
+        "w": 29,
+        "h": 39
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "closing-thesis",
+    "name": "Closing thesis",
+    "tags": [
+      "closing"
+    ],
+    "use": "Return to premise and memorable conclusion",
+    "avoid": "Avoid generic thanks-only ending unless requested",
+    "slots": [
+      {
+        "role": "title",
+        "x": 9,
+        "y": 22,
+        "w": 82,
+        "h": 43
+      },
+      {
+        "role": "subtitle",
+        "x": 10,
+        "y": 73,
+        "w": 72,
+        "h": 12
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  },
+  {
+    "id": "appendix-dense",
+    "name": "Reference appendix",
+    "tags": [
+      "appendix",
+      "data"
+    ],
+    "use": "Detailed evidence for read-alone use",
+    "avoid": "Don't hide pivotal caveats here",
+    "slots": [
+      {
+        "role": "title",
+        "x": 6,
+        "y": 7,
+        "w": 88,
+        "h": 13
+      },
+      {
+        "role": "table",
+        "x": 6,
+        "y": 24,
+        "w": 88,
+        "h": 61
+      },
+      {
+        "role": "caption",
+        "x": 6,
+        "y": 88,
+        "w": 88,
+        "h": 7
+      },
+      {
+        "role": "source",
+        "x": 6,
+        "y": 96,
+        "w": 88,
+        "h": 3,
+        "optional": true
+      }
+    ],
+    "notes": "Adapt to content and native units. Reserve source note space; avoid shrinking to fit. Full-bleed background/title overlap is intentional only if contrast is verified."
+  }
+]

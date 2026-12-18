@@ -1,0 +1,6 @@
+interface:
+  display_name: Evidence Quality
+  short_description: Check claims and correct source-backed errors
+  default_prompt: Use $evidence-quality to improve this material and verify the changes.
+policy:
+  allow_implicit_invocation: false

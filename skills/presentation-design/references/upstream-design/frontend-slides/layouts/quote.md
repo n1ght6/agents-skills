@@ -1,0 +1,4 @@
+# Quote layouts
+
+- [Ruled Verse](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/quote/ruled-verse/layout.md) — The quotation set like handwriting on ruled paper. Each display-scale line of the quote stands on its own full-width hairline rule, the key phrase carries the accent, and the attribution signs off beneath the last rule like a letter. No quote glyph, no portrait by default — the ruled lines themselves are the motif.
+- [Testimony](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/quote/testimony/layout.md) — Pull-quote content slide. A giant accent quote glyph hangs in the top margin, the quotation runs at display scale across two-thirds of the stage, and a ruled attribution block signs it. Optional 360×360 portrait plate on the right.

@@ -1,0 +1,4 @@
+# Comparison layouts
+
+- [Fulcrum](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/comparison/fulcrum/layout.md) — Tale-of-the-tape comparison. Attribute labels run down the center spine of the stage in mono caps; the two options' values flank them left and right in ruled rows, reading toward the middle. Option nameplates head their columns, the favored one carrying the accent. No cards, no checkmarks — a spec-sheet duel.
+- [Ledger Versus](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/comparison/ledger-versus/layout.md) — Two-column comparison split by a single center hairline. Mono column headers (one may carry the accent as the favored side), then 2–3 horizontally aligned pairs of point-title and description. Optional banner image under each header. No table borders, no check/cross icons — alignment does the arguing.

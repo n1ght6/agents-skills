@@ -1,0 +1,19 @@
+{
+  "hypothesis": null,
+  "baseline_run": null,
+  "code_revision": null,
+  "data_revision": null,
+  "split_id": null,
+  "initialization": null,
+  "seed": null,
+  "optimizer": null,
+  "scheduler": null,
+  "augmentations": null,
+  "budget": null,
+  "hardware": null,
+  "evaluator": null,
+  "primary_metrics": [],
+  "guardrails": [],
+  "acceptance": null,
+  "run_id": null
+}

@@ -1,0 +1,729 @@
+{
+  "owners": {
+    "engineering-workflow": [
+      "engineering-plan",
+      "engineering-debug",
+      "engineering-refactor",
+      "engineering-review",
+      "engineering-tests",
+      "domain-modeling",
+      "dependency-maintenance",
+      "prototype",
+      "grill-me",
+      "spec-quality",
+      "technical-writing",
+      "performance-engineering"
+    ],
+    "ml-engineering": [
+      "grill-me",
+      "engineering-tests",
+      "engineering-debug",
+      "hf-cli",
+      "performance-engineering",
+      "project-context"
+    ],
+    "cv-engineering": [
+      "engineering-tests",
+      "hf-cli",
+      "figure-design",
+      "performance-engineering",
+      "project-context"
+    ],
+    "presentation-design": [
+      "presentation-art-direction",
+      "slide-layout-library",
+      "presentation-visual-qa",
+      "artifact-themes",
+      "figure-design",
+      "evidence-quality",
+      "humanizer-ru",
+      "prose-unslop"
+    ],
+    "frontend-workflow": [
+      "frontend-quality",
+      "taste-skill",
+      "impeccable",
+      "ux-ui-roast",
+      "react-engineering",
+      "engineering-tests",
+      "performance-engineering"
+    ],
+    "document-production": [
+      "document-quality",
+      "gost-documents",
+      "humanizer-ru",
+      "prose-unslop",
+      "technical-writing",
+      "spec-quality",
+      "evidence-quality",
+      "figure-design",
+      "artifact-themes",
+      "document-visual-qa",
+      "deep-paraphrase-ru"
+    ],
+    "scientific-research": [
+      "evidence-quality",
+      "hf-cli",
+      "figure-design",
+      "grill-me"
+    ],
+    "workspace-workflow": [
+      "workspace-audit",
+      "safe-cleanup",
+      "doc-cleanup",
+      "handoff",
+      "project-context"
+    ],
+    "learning-coach": [],
+    "skill-maintenance": [
+      "skill-security-auditor",
+      "engineering-tests",
+      "engineering-review",
+      "workspace-audit",
+      "prose-unslop",
+      "humanizer-ru"
+    ]
+  },
+  "shared": [
+    "engineering-lessons",
+    "cost-aware-delegation"
+  ],
+  "implicit": [
+    "cv-engineering",
+    "document-production",
+    "engineering-workflow",
+    "frontend-workflow",
+    "learning-coach",
+    "ml-engineering",
+    "presentation-design",
+    "scientific-research",
+    "skill-maintenance",
+    "workspace-workflow"
+  ],
+  "private": [
+    "artifact-themes",
+    "cost-aware-delegation",
+    "deep-paraphrase-ru",
+    "dependency-maintenance",
+    "doc-cleanup",
+    "document-quality",
+    "document-visual-qa",
+    "domain-modeling",
+    "engineering-debug",
+    "engineering-lessons",
+    "engineering-plan",
+    "engineering-refactor",
+    "engineering-review",
+    "engineering-tests",
+    "evidence-quality",
+    "figure-design",
+    "frontend-quality",
+    "gost-documents",
+    "grill-me",
+    "handoff",
+    "hf-cli",
+    "humanizer-ru",
+    "impeccable",
+    "performance-engineering",
+    "presentation-art-direction",
+    "presentation-visual-qa",
+    "project-context",
+    "prose-unslop",
+    "prototype",
+    "react-engineering",
+    "safe-cleanup",
+    "skill-security-auditor",
+    "slide-layout-library",
+    "spec-quality",
+    "taste-skill",
+    "technical-writing",
+    "ux-ui-roast",
+    "workspace-audit"
+  ],
+  "schema_version": 2,
+  "edges": [
+    {
+      "from": "engineering-workflow",
+      "to": "engineering-plan",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "engineering-debug",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "engineering-refactor",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "engineering-review",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "engineering-tests",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "domain-modeling",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "dependency-maintenance",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "prototype",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "grill-me",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "spec-quality",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "technical-writing",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "performance-engineering",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "grill-me",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "engineering-tests",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "engineering-debug",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "hf-cli",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "performance-engineering",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "project-context",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "engineering-tests",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "hf-cli",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "figure-design",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "performance-engineering",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "project-context",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "presentation-art-direction",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "slide-layout-library",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "presentation-visual-qa",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "artifact-themes",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "figure-design",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "evidence-quality",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "humanizer-ru",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "presentation-design",
+      "to": "prose-unslop",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "frontend-quality",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "taste-skill",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "impeccable",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "ux-ui-roast",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "react-engineering",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "engineering-tests",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "performance-engineering",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "document-quality",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "gost-documents",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "humanizer-ru",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "prose-unslop",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "technical-writing",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "spec-quality",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "evidence-quality",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "figure-design",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "artifact-themes",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "document-production",
+      "to": "document-visual-qa",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "scientific-research",
+      "to": "evidence-quality",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "scientific-research",
+      "to": "hf-cli",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "scientific-research",
+      "to": "figure-design",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "scientific-research",
+      "to": "grill-me",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "workspace-workflow",
+      "to": "workspace-audit",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "workspace-workflow",
+      "to": "safe-cleanup",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "workspace-workflow",
+      "to": "doc-cleanup",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "workspace-workflow",
+      "to": "handoff",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "workspace-workflow",
+      "to": "project-context",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "skill-security-auditor",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "engineering-tests",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "engineering-review",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "workspace-audit",
+      "type": "optional",
+      "when": "Relevant to requested outcome; consult owner route, not automatically."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "presentation-design",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "document-production",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "scientific-research",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "workspace-workflow",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "learning-coach",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "engineering-lessons",
+      "type": "requires",
+      "when": "Substantive task checkpoint; persistence only when authorized and useful."
+    },
+    {
+      "from": "engineering-workflow",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "ml-engineering",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "presentation-design",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "frontend-workflow",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "document-production",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "scientific-research",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "workspace-workflow",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "learning-coach",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "cost-aware-delegation",
+      "type": "optional",
+      "when": "Actual delegation economically justified."
+    },
+    {
+      "from": "cv-engineering",
+      "to": "ml-engineering",
+      "type": "optional",
+      "when": "General ML method needed; read matching reference only, never run owner.",
+      "mode": "reference-only"
+    },
+    {
+      "from": "ml-engineering",
+      "to": "cv-engineering",
+      "type": "optional",
+      "when": "Image geometry method needed; read reference only.",
+      "mode": "reference-only"
+    },
+    {
+      "from": "engineering-tests",
+      "to": "engineering-refactor",
+      "type": "verifies",
+      "when": "Behavior-preserving change; proportional tests."
+    },
+    {
+      "from": "presentation-visual-qa",
+      "to": "presentation-design",
+      "type": "verifies",
+      "when": "Actual rendered slides; report coverage."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "prose-unslop",
+      "type": "optional",
+      "when": "Requested instruction editing or identified clarity issue in the relevant language; preserve contracts and scope."
+    },
+    {
+      "from": "skill-maintenance",
+      "to": "humanizer-ru",
+      "type": "optional",
+      "when": "Requested instruction editing or identified clarity issue in the relevant language; preserve contracts and scope."
+    },
+    {
+      "from": "document-production",
+      "to": "deep-paraphrase-ru",
+      "type": "optional",
+      "when": "Russian source reconstruction, argument analysis, comparison or attribution review. Exclude proofreading and new drafts."
+    },
+    {
+      "from": "deep-paraphrase-ru",
+      "to": "humanizer-ru",
+      "type": "optional",
+      "when": "Optional single style pass followed by semantic verification against source."
+    }
+  ],
+  "routing_examples": [
+    {
+      "request": "Исправь баг загрузки OBB-меток",
+      "owner": "cv-engineering"
+    },
+    {
+      "request": "Найди новые статьи об OBB",
+      "owner": "scientific-research"
+    },
+    {
+      "request": "Сделай презентацию об OBB",
+      "owner": "presentation-design"
+    },
+    {
+      "request": "Объясни, как работает OBB",
+      "owner": "learning-coach"
+    },
+    {
+      "request": "Найди устаревшие OBB-датасеты",
+      "owner": "workspace-workflow"
+    },
+    {
+      "request": "Проверь скилл для OBB",
+      "owner": "skill-maintenance"
+    },
+    {
+      "request": "Исправь ошибку API",
+      "owner": "engineering-workflow"
+    },
+    {
+      "request": "Сделай научный отчёт по результатам ML",
+      "owner": "document-production"
+    },
+    {
+      "request": "Оптимизируй обучение модели",
+      "owner": "ml-engineering"
+    },
+    {
+      "request": "Улучши интерфейс для разметки",
+      "owner": "frontend-workflow"
+    },
+    {
+      "request": "Глубоко перефразируй русский текст отчёта, сохрани термины и ссылки",
+      "owner": "document-production"
+    }
+  ],
+  "package_revision": "v6.2"
+}

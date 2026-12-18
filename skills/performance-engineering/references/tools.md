@@ -1,0 +1,4 @@
+# Tool map
+Python CPU: cProfile or installed py-spy/Scalene; memory: tracemalloc (Python allocations only), installed Memray/psutil; PyTorch: torch.profiler with bounded schedule, CUDA memory stats; CUDA timeline: Nsight Systems; kernel diagnosis: Nsight Compute; ONNX Runtime/TensorRT: runtime profiler; browser: DevTools Performance/React Profiler. Verify actual flags/version and side effects; never auto-install. Warm-up, representative workload, synchronization, repeat count, hardware and precision are part of result. Profiling overhead differs from production latency.
+
+For end-to-end serial stage timing record sample ID, warmup flag, stage, monotonic start/end, hardware and batch; compute per-sample totals and p50/p95 across matched runs. Overlapping CPU/GPU stages cannot be summed as wall-clock latency. Synchronize only where appropriate for measured GPU time; document profiling overhead. Verify actual decisions and memory as well as speed.

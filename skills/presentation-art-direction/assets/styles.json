@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "swiss-grid",
+    "name": "Swiss international",
+    "tags": [
+      "analytical",
+      "consulting",
+      "technical"
+    ],
+    "palette": {
+      "background": "#F5F3ED",
+      "ink": "#202020",
+      "accent": "#CE322B",
+      "muted": "#65635F",
+      "rule": "#D8D5CD"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "12-column strict left anchors; large title and exposed margins",
+    "motif": "Red index tab, hairline rules; no decorative gradients",
+    "usage": "Strict 12-column grid; anchors x=6%, 34%, 62%; headline 36–52 pt, restrained 18–22 pt body, left alignment. Accent as index or 1–2 rules, not body copy. Dense data uses flat grid and aligned numeric columns. Avoid faux-modern rounded cards.",
+    "depth": "expanded"
+  },
+  {
+    "id": "editorial-ink",
+    "name": "Editorial ink",
+    "tags": [
+      "research",
+      "culture",
+      "strategy"
+    ],
+    "palette": {
+      "background": "#F7F1E7",
+      "ink": "#24211E",
+      "accent": "#97523B",
+      "muted": "#675C53",
+      "rule": "#E2D6C6"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Inter",
+      "PT Sans"
+    ],
+    "composition": "asymmetric 5:7 columns, image crop and generous caption band",
+    "motif": "Fine rules and folio numbers; no dense ornamental borders",
+    "usage": "Use serif display only when installed and Cyrillic supported, sans body. Offset image and text columns; rule and caption tie them together. Alternate full-page image with quiet narrative; no repeated symmetrical tiles.",
+    "depth": "expanded"
+  },
+  {
+    "id": "product-keynote",
+    "name": "Product keynote",
+    "tags": [
+      "product",
+      "launch",
+      "demo"
+    ],
+    "palette": {
+      "background": "#111315",
+      "ink": "#F5F5F4",
+      "accent": "#76CBFA",
+      "muted": "#B0B5B8",
+      "rule": "#30363B"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "single dominant visual centered or offset; extreme scale contrast",
+    "motif": "Object spotlight, clean silhouettes; no miniature cards",
+    "usage": "One dominant product or schematic at 45–65% canvas, very short display headline, low visual noise. Alternate hero and proof slides; no decorative gradients on chart area. Make the object meaningful, not stock decoration.",
+    "depth": "expanded"
+  },
+  {
+    "id": "japanese-quiet",
+    "name": "Japanese quiet",
+    "tags": [
+      "culture",
+      "wellness",
+      "architecture"
+    ],
+    "palette": {
+      "background": "#F7F5EF",
+      "ink": "#262B27",
+      "accent": "#677B67",
+      "muted": "#666B62",
+      "rule": "#D8DDD2"
+    },
+    "heading_fonts": [
+      "Noto Serif",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "Noto Sans",
+      "Arial"
+    ],
+    "composition": "wide margins; asymmetrical object and short type; low density",
+    "motif": "Thin vertical marks and muted natural textures; no clutter",
+    "usage": "Leave a generous empty field, align to few shared edges, restrained warm neutral tones, one asymmetric focal point. Reduce title density, use accent sparingly; evidence slides may be denser but retain quiet margins.",
+    "depth": "expanded"
+  },
+  {
+    "id": "scientific-editorial",
+    "name": "Scientific editorial",
+    "tags": [
+      "research",
+      "ml",
+      "cv",
+      "engineering"
+    ],
+    "palette": {
+      "background": "#F4F6F5",
+      "ink": "#182F36",
+      "accent": "#007F81",
+      "muted": "#50656B",
+      "rule": "#CBDDDB"
+    },
+    "heading_fonts": [
+      "IBM Plex Sans",
+      "Arial"
+    ],
+    "body_fonts": [
+      "IBM Plex Sans",
+      "Arial"
+    ],
+    "composition": "strong figure field with precise annotations and visible methods",
+    "motif": "Numbered panels and fine technical leader lines; no fake data",
+    "usage": "Lead with a result headline and a single main figure; reserve side column for method or uncertainty, 6% bottom for source. Use large axis labels and matched comparison scales; neutral data, one accent for proposed method. Distinguish evidence and hypothesis.",
+    "depth": "expanded"
+  },
+  {
+    "id": "technical-blueprint",
+    "name": "Technical blueprint",
+    "tags": [
+      "architecture",
+      "systems",
+      "engineering"
+    ],
+    "palette": {
+      "background": "#112B43",
+      "ink": "#F0F6FA",
+      "accent": "#5EE2D5",
+      "muted": "#ABC2D0",
+      "rule": "#33536C"
+    },
+    "heading_fonts": [
+      "IBM Plex Mono",
+      "Consolas"
+    ],
+    "body_fonts": [
+      "IBM Plex Sans",
+      "Arial"
+    ],
+    "composition": "modular diagram field, labels outside flows",
+    "motif": "Grid ticks and outlined geometry; keep contrast; no noisy grids",
+    "usage": "Use 12 columns; allocate 7–8 to the diagram, 3–4 to aligned explanations. Reserve 6% outer margin. Thin monochrome lines; accent only for a named path. Place labels beside, not across, arrows. 28–36 pt title; 16–20 pt annotation; do not simulate engineering measurements.",
+    "depth": "expanded"
+  },
+  {
+    "id": "bauhaus-block",
+    "name": "Bauhaus block",
+    "tags": [
+      "education",
+      "design",
+      "culture"
+    ],
+    "palette": {
+      "background": "#F5EBDD",
+      "ink": "#222222",
+      "accent": "#BF382C",
+      "muted": "#625C53",
+      "rule": "#E6CB62"
+    },
+    "heading_fonts": [
+      "Futura",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "bold geometric anchors, stepped asymmetry, clear negative space",
+    "motif": "Primary geometry; avoid random shape piles",
+    "usage": "Use geometric forms as meaningful section/sequence markers, one strong primary accent, asymmetric modular alignment. Do not scatter shapes or repeat them as decoration on dense data slides.",
+    "depth": "expanded"
+  },
+  {
+    "id": "luxury-editorial",
+    "name": "Luxury editorial",
+    "tags": [
+      "luxury",
+      "fashion",
+      "brand"
+    ],
+    "palette": {
+      "background": "#F4EFE7",
+      "ink": "#27221F",
+      "accent": "#8C6644",
+      "muted": "#685F55",
+      "rule": "#E0D4C1"
+    },
+    "heading_fonts": [
+      "Bodoni MT",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "large serif headlines, restrained labels and image-led spreads",
+    "motif": "Fine rules and subtle warm accents; no shiny gold effects",
+    "usage": "Use deliberate scale contrast and generous margins, serif display only if fonts available. Crop images with clear focal point; muted accent rule; avoid ornamental gradients or low contrast fine print.",
+    "depth": "expanded"
+  },
+  {
+    "id": "neo-brutal",
+    "name": "Neo brutal",
+    "tags": [
+      "creative",
+      "startup",
+      "campaign"
+    ],
+    "palette": {
+      "background": "#F7F4D8",
+      "ink": "#1A1A1A",
+      "accent": "#DB4D39",
+      "muted": "#52514D",
+      "rule": "#DFC95D"
+    },
+    "heading_fonts": [
+      "Arial Black",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "hard-edge composition and oversized type with offset blocks",
+    "motif": "Visible solid strokes; no shadows unless deliberate",
+    "usage": "Use hard-edge composition and oversized type with offset blocks. Motif: Visible solid strokes; no shadows unless deliberate. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "modern-museum",
+    "name": "Modern museum",
+    "tags": [
+      "culture",
+      "history",
+      "art"
+    ],
+    "palette": {
+      "background": "#F5F3EE",
+      "ink": "#242522",
+      "accent": "#6B624D",
+      "muted": "#696A61",
+      "rule": "#D9D5C9"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "gallery wall with image as object and margin caption",
+    "motif": "Accession labels and generous breathing room",
+    "usage": "One hero object on roughly 65% of the slide, with a precise label and generous neutral margin. Place caption on a shared baseline; optional inset detail only when it supports the claim. Use typographic index as a quiet motif. Keep visual evidence aspect-correct and credits readable.",
+    "depth": "expanded"
+  },
+  {
+    "id": "consulting-light",
+    "name": "Consulting light",
+    "tags": [
+      "business",
+      "strategy",
+      "finance"
+    ],
+    "palette": {
+      "background": "#FAFAF8",
+      "ink": "#202F3A",
+      "accent": "#116A83",
+      "muted": "#53616A",
+      "rule": "#DDE3E6"
+    },
+    "heading_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "body_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "composition": "action headline and evidence panels on consistent grid",
+    "motif": "Top rule, subtle chart highlight; no decorative icons",
+    "usage": "Use a complete-sentence assertion headline on a 12-column grid. Reserve 65–75% height for evidence; align 2–3 supporting evidence fields, not independent card boxes. Use a single highlight on the decision variable and a quiet source strip. For dense comparisons use tabular numbers and matched scales.",
+    "depth": "expanded"
+  },
+  {
+    "id": "consulting-dark",
+    "name": "Consulting dark",
+    "tags": [
+      "executive",
+      "strategy",
+      "finance"
+    ],
+    "palette": {
+      "background": "#17252D",
+      "ink": "#F5F7F6",
+      "accent": "#7DD4C1",
+      "muted": "#B8C6C8",
+      "rule": "#3D5057"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "dark overview with large evidence field and restrained text",
+    "motif": "Thin divider and highlighted key metric; no neon glow",
+    "usage": "Use dark overview with large evidence field and restrained text. Motif: Thin divider and highlighted key metric; no neon glow. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "newspaper",
+    "name": "Newspaper analysis",
+    "tags": [
+      "policy",
+      "journalism",
+      "research"
+    ],
+    "palette": {
+      "background": "#F6F3E9",
+      "ink": "#22201D",
+      "accent": "#9E352E",
+      "muted": "#6D665E",
+      "rule": "#DAD1BF"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Arial",
+      "PT Sans"
+    ],
+    "composition": "column rhythm with a lead story and secondary proof",
+    "motif": "Masthead-like kicker and column rules",
+    "usage": "Use column rhythm with a lead story and secondary proof. Motif: Masthead-like kicker and column rules. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "industrial",
+    "name": "Industrial precision",
+    "tags": [
+      "manufacturing",
+      "operations",
+      "engineering"
+    ],
+    "palette": {
+      "background": "#EDEEEA",
+      "ink": "#222826",
+      "accent": "#B14D2C",
+      "muted": "#59635D",
+      "rule": "#CED4CA"
+    },
+    "heading_fonts": [
+      "DIN Alternate",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "large product/process framing, labels aligned to modules",
+    "motif": "Measurement ticks, matte materials; no faux safety labels",
+    "usage": "Use large product/process framing, labels aligned to modules. Motif: Measurement ticks, matte materials; no faux safety labels. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "monochrome",
+    "name": "Monochrome modern",
+    "tags": [
+      "portfolio",
+      "architecture",
+      "product"
+    ],
+    "palette": {
+      "background": "#FFFFFF",
+      "ink": "#181818",
+      "accent": "#434343",
+      "muted": "#686868",
+      "rule": "#D6D6D6"
+    },
+    "heading_fonts": [
+      "Helvetica",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Helvetica",
+      "Arial"
+    ],
+    "composition": "image scale and typographic hierarchy carry contrast",
+    "motif": "Black/white blocks and crisp crop; no redundant color",
+    "usage": "Use image scale and typographic hierarchy carry contrast. Motif: Black/white blocks and crisp crop; no redundant color. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "warm-human",
+    "name": "Warm human",
+    "tags": [
+      "education",
+      "health",
+      "community"
+    ],
+    "palette": {
+      "background": "#FFF5EA",
+      "ink": "#322923",
+      "accent": "#B05237",
+      "muted": "#74635A",
+      "rule": "#F2DAC8"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Nunito Sans",
+      "Arial"
+    ],
+    "composition": "friendly editorial split, portraits or contextual photos",
+    "motif": "Soft round image crop only when relevant",
+    "usage": "Use friendly editorial split, portraits or contextual photos. Motif: Soft round image crop only when relevant. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "botanical",
+    "name": "Botanical field",
+    "tags": [
+      "environment",
+      "agriculture",
+      "biology"
+    ],
+    "palette": {
+      "background": "#F1F4E9",
+      "ink": "#25382D",
+      "accent": "#48754E",
+      "muted": "#56675C",
+      "rule": "#D6E4CE"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Noto Sans",
+      "Arial"
+    ],
+    "composition": "specimen and annotation layout with generous margins",
+    "motif": "Leaf-like linework or actual specimen crop; no stock plant decoration",
+    "usage": "Use specimen and annotation layout with generous margins. Motif: Leaf-like linework or actual specimen crop; no stock plant decoration. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "oceanic",
+    "name": "Oceanic systems",
+    "tags": [
+      "climate",
+      "science",
+      "operations"
+    ],
+    "palette": {
+      "background": "#EAF5F6",
+      "ink": "#133843",
+      "accent": "#087E8C",
+      "muted": "#536A73",
+      "rule": "#C3E4E7"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "horizontal field and layered evidence rows",
+    "motif": "Wave-like dividers only for real flow; no heavy gradients",
+    "usage": "Use horizontal field and layered evidence rows. Motif: Wave-like dividers only for real flow; no heavy gradients. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "midnight-data",
+    "name": "Midnight data",
+    "tags": [
+      "analytics",
+      "ml",
+      "cybersecurity"
+    ],
+    "palette": {
+      "background": "#101924",
+      "ink": "#EDF3F7",
+      "accent": "#58D3B4",
+      "muted": "#A6BAC9",
+      "rule": "#2C4053"
+    },
+    "heading_fonts": [
+      "IBM Plex Mono",
+      "Consolas"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "dominant graph with aligned side annotation, stable scales",
+    "motif": "Small coordinate labels; no dashboard overload",
+    "usage": "Dark chart canvas with clear gridlines and readable ticks, one highlighted series, metric rail at side. No glows; label data directly when feasible. Alternate analytical and concise summary slides.",
+    "depth": "expanded"
+  },
+  {
+    "id": "terminal",
+    "name": "Terminal research",
+    "tags": [
+      "developer",
+      "tools",
+      "software",
+      "ml"
+    ],
+    "palette": {
+      "background": "#121714",
+      "ink": "#D8F7DF",
+      "accent": "#70D391",
+      "muted": "#ABC2AE",
+      "rule": "#2F4034"
+    },
+    "heading_fonts": [
+      "JetBrains Mono",
+      "Consolas"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "code/diagram focused with sparse explanatory text",
+    "motif": "Prompt-like marker and line numbers only when real",
+    "usage": "Use code/diagram focused with sparse explanatory text. Motif: Prompt-like marker and line numbers only when real. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "retro-print",
+    "name": "Retro print",
+    "tags": [
+      "history",
+      "culture",
+      "branding"
+    ],
+    "palette": {
+      "background": "#F6E6C8",
+      "ink": "#382B22",
+      "accent": "#A34335",
+      "muted": "#725B49",
+      "rule": "#D8B88A"
+    },
+    "heading_fonts": [
+      "Cooper Black",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "composition": "poster-like title, deliberately coarse textures in margins",
+    "motif": "Halftone as decorative texture only; preserve readable text",
+    "usage": "Use poster-like title, deliberately coarse textures in margins. Motif: Halftone as decorative texture only; preserve readable text. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "futurist",
+    "name": "Futurist precision",
+    "tags": [
+      "technology",
+      "future",
+      "product"
+    ],
+    "palette": {
+      "background": "#111827",
+      "ink": "#EDF2FC",
+      "accent": "#8EA7FF",
+      "muted": "#B8C4E0",
+      "rule": "#35405D"
+    },
+    "heading_fonts": [
+      "Space Grotesk",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "large clean geometric focal point with thin technical labels",
+    "motif": "Angular accents, controlled contrast; no generic glow soup",
+    "usage": "Use large clean geometric focal point with thin technical labels. Motif: Angular accents, controlled contrast; no generic glow soup. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "pastel-studio",
+    "name": "Pastel studio",
+    "tags": [
+      "creative",
+      "education",
+      "lifestyle"
+    ],
+    "palette": {
+      "background": "#F9F4F7",
+      "ink": "#352C38",
+      "accent": "#835B91",
+      "muted": "#736775",
+      "rule": "#E9D9E7"
+    },
+    "heading_fonts": [
+      "DM Sans",
+      "Arial"
+    ],
+    "body_fonts": [
+      "DM Sans",
+      "Arial"
+    ],
+    "composition": "playful but aligned asymmetry and soft accents",
+    "motif": "Single colored field or cutout; no unreadable pastel text",
+    "usage": "Use playful but aligned asymmetry and soft accents. Motif: Single colored field or cutout; no unreadable pastel text. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "academic",
+    "name": "Academic modern",
+    "tags": [
+      "lecture",
+      "research",
+      "thesis"
+    ],
+    "palette": {
+      "background": "#FAF8F3",
+      "ink": "#242E39",
+      "accent": "#315B8A",
+      "muted": "#5C6571",
+      "rule": "#DFE3E9"
+    },
+    "heading_fonts": [
+      "PT Serif",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "PT Sans",
+      "Arial"
+    ],
+    "composition": "clear headline plus figures/methods, moderate density",
+    "motif": "Numbered sections and footnotes; no extraneous motifs",
+    "usage": "Use clear headline plus figures/methods, moderate density. Motif: Numbered sections and footnotes; no extraneous motifs. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "field-notes",
+    "name": "Field notes",
+    "tags": [
+      "research",
+      "history",
+      "exploration"
+    ],
+    "palette": {
+      "background": "#F6EFD9",
+      "ink": "#342F29",
+      "accent": "#8D5739",
+      "muted": "#706658",
+      "rule": "#D9CBB0"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Arial",
+      "PT Sans"
+    ],
+    "composition": "annotated image and margin notes, uneven but aligned columns",
+    "motif": "Field labels and specimen numbers; no faux handwritten text",
+    "usage": "Use real image on 7–8 columns, notes on 3–4. Link annotations to distinct regions with numbered markers and a legend; use only a few markers per image. Keep consistent zoom and scale for comparative images. No fabricated handwriting, coordinates or laboratory tags.",
+    "depth": "expanded"
+  },
+  {
+    "id": "architecture",
+    "name": "Architectural portfolio",
+    "tags": [
+      "architecture",
+      "design",
+      "engineering"
+    ],
+    "palette": {
+      "background": "#F2F1EE",
+      "ink": "#262626",
+      "accent": "#8C5741",
+      "muted": "#6A6965",
+      "rule": "#D8D6D0"
+    },
+    "heading_fonts": [
+      "Helvetica",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Helvetica",
+      "Arial"
+    ],
+    "composition": "large architectural image or drawing, crisp white frames",
+    "motif": "Plan-line strokes and small scale labels only if accurate",
+    "usage": "Use large architectural image or drawing, crisp white frames. Motif: Plan-line strokes and small scale labels only if accurate. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "motion-poster",
+    "name": "Motion poster",
+    "tags": [
+      "event",
+      "creative",
+      "product"
+    ],
+    "palette": {
+      "background": "#1C1B24",
+      "ink": "#F8F5EC",
+      "accent": "#FFB64A",
+      "muted": "#BDB6C5",
+      "rule": "#454052"
+    },
+    "heading_fonts": [
+      "Arial Black",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "oversize diagonal visual movement but stable type anchors",
+    "motif": "Single gesture across section; motion optional and reduced",
+    "usage": "Use oversize diagonal visual movement but stable type anchors. Motif: Single gesture across section; motion optional and reduced. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "newsroom-data",
+    "name": "Newsroom data",
+    "tags": [
+      "policy",
+      "research",
+      "data"
+    ],
+    "palette": {
+      "background": "#FFFFFF",
+      "ink": "#212A31",
+      "accent": "#B44035",
+      "muted": "#56626A",
+      "rule": "#DEE4E7"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "chart-led headline, annotations within plot and short context",
+    "motif": "Key comparison in red; no chart decorations",
+    "usage": "Make chart the visual anchor (at least 55% canvas); use a short conclusion, direct annotations at meaningful points and a compact explanatory note. 30–42 pt headline, 16–20 pt labels. Use visible baseline and comparison units. Avoid ornamental grids; do not use selective axes to exaggerate effects.",
+    "depth": "expanded"
+  },
+  {
+    "id": "finance-ledger",
+    "name": "Finance ledger",
+    "tags": [
+      "finance",
+      "operations",
+      "executive"
+    ],
+    "palette": {
+      "background": "#F2F5F2",
+      "ink": "#20372D",
+      "accent": "#1B7851",
+      "muted": "#55675D",
+      "rule": "#D5E2D8"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "composition": "precise tables, grouped figures, wide label columns",
+    "motif": "Rules and tabular digits, highlight variance with sign and color",
+    "usage": "Use a wide label column and right-aligned numeric columns on a baseline grid. Distinguish units in headers, values by precision and signs. Thin horizontal rules only between semantic groups. Highlight variance using sign or label as well as color. Use chart instead when a trend is the actual message.",
+    "depth": "expanded"
+  },
+  {
+    "id": "health-clinical",
+    "name": "Clinical clarity",
+    "tags": [
+      "health",
+      "science",
+      "education"
+    ],
+    "palette": {
+      "background": "#F4F8FA",
+      "ink": "#1D3645",
+      "accent": "#147E91",
+      "muted": "#586A75",
+      "rule": "#D5E8EE"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "clear explanatory diagrams, clean and moderate density",
+    "motif": "Anatomical/clinical imagery only when accurate",
+    "usage": "Use clear explanatory diagrams, clean and moderate density. Motif: Anatomical/clinical imagery only when accurate. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "art-catalog",
+    "name": "Art catalog",
+    "tags": [
+      "art",
+      "design",
+      "portfolio"
+    ],
+    "palette": {
+      "background": "#FAF7F0",
+      "ink": "#252422",
+      "accent": "#7E534F",
+      "muted": "#6B6861",
+      "rule": "#E5DED0"
+    },
+    "heading_fonts": [
+      "Garamond",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "oversize art reproduction and discreet metadata",
+    "motif": "Fine captions and intentional empty space",
+    "usage": "Use oversize art reproduction and discreet metadata. Motif: Fine captions and intentional empty space. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "sport-editorial",
+    "name": "Sport editorial",
+    "tags": [
+      "sports",
+      "performance",
+      "campaign"
+    ],
+    "palette": {
+      "background": "#131B22",
+      "ink": "#F5F5F0",
+      "accent": "#F6C445",
+      "muted": "#B9C1C4",
+      "rule": "#3C454C"
+    },
+    "heading_fonts": [
+      "Arial Black",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "big stats, action crops, strong diagonal visual direction",
+    "motif": "Number motif with clean horizontal text",
+    "usage": "Use big stats, action crops, strong diagonal visual direction. Motif: Number motif with clean horizontal text. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "forest-dark",
+    "name": "Forest dark",
+    "tags": [
+      "sustainability",
+      "science",
+      "nature"
+    ],
+    "palette": {
+      "background": "#162B25",
+      "ink": "#EEF5E6",
+      "accent": "#B8DA83",
+      "muted": "#B2C7B4",
+      "rule": "#3B574A"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "large real-world image or diagram and quiet text band",
+    "motif": "Muted contour lines, avoid generic leaf icons",
+    "usage": "Use large real-world image or diagram and quiet text band. Motif: Muted contour lines, avoid generic leaf icons. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "cobalt-modern",
+    "name": "Cobalt modern",
+    "tags": [
+      "startup",
+      "strategy",
+      "technology"
+    ],
+    "palette": {
+      "background": "#F1F4FF",
+      "ink": "#182654",
+      "accent": "#264FD4",
+      "muted": "#576284",
+      "rule": "#D7DFF9"
+    },
+    "heading_fonts": [
+      "Space Grotesk",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "bold contrast sections and asymmetric wide evidence panels",
+    "motif": "Single blue strip or underline, not blue everything",
+    "usage": "Use bold contrast sections and asymmetric wide evidence panels. Motif: Single blue strip or underline, not blue everything. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "terracotta",
+    "name": "Terracotta studio",
+    "tags": [
+      "design",
+      "hospitality",
+      "culture"
+    ],
+    "palette": {
+      "background": "#F7ECE0",
+      "ink": "#38281F",
+      "accent": "#A65237",
+      "muted": "#776156",
+      "rule": "#EAD0BA"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "warm image-led editorial with strong negative space",
+    "motif": "Clay-colored geometric fields; no faux paper clutter",
+    "usage": "Use warm image-led editorial with strong negative space. Motif: Clay-colored geometric fields; no faux paper clutter. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "paper-cut",
+    "name": "Paper cut",
+    "tags": [
+      "education",
+      "creative",
+      "concept"
+    ],
+    "palette": {
+      "background": "#FAF5E7",
+      "ink": "#2D3330",
+      "accent": "#2C8272",
+      "muted": "#676A5E",
+      "rule": "#DDE6D1"
+    },
+    "heading_fonts": [
+      "DM Sans",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "composition": "layered simplified shapes, one focal grouping",
+    "motif": "Flat paper-like edges; retain accurate diagram relationships",
+    "usage": "Use layered simplified shapes, one focal grouping. Motif: Flat paper-like edges; retain accurate diagram relationships. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "high-contrast",
+    "name": "High contrast clarity",
+    "tags": [
+      "accessibility",
+      "training",
+      "public"
+    ],
+    "palette": {
+      "background": "#FFFFFF",
+      "ink": "#101010",
+      "accent": "#1740B5",
+      "muted": "#4A4A4A",
+      "rule": "#E0E0E0"
+    },
+    "heading_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "body_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "composition": "large readable type and direct visual labels; simple layouts",
+    "motif": "Strong strokes and non-color signals; no subtle text",
+    "usage": "Choose a tested dark-on-light or light-on-dark pair; use noncolor encodings for key distinctions. Keep primary content at 20–28 pt, direct labels, generous line spacing. One dominant comparison per slide. Reserve smaller text for noncritical provenance and verify projection readability.",
+    "depth": "expanded"
+  },
+  {
+    "id": "soft-tech",
+    "name": "Soft technology",
+    "tags": [
+      "product",
+      "software",
+      "education"
+    ],
+    "palette": {
+      "background": "#EFF3F8",
+      "ink": "#202D42",
+      "accent": "#416AAB",
+      "muted": "#5F6C7E",
+      "rule": "#D9E3F0"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "product proof on broad panels and restrained visual detail",
+    "motif": "Light boundary lines; avoid endless rounded cards",
+    "usage": "Use product proof on broad panels and restrained visual detail. Motif: Light boundary lines; avoid endless rounded cards. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "noir-cinema",
+    "name": "Noir cinema",
+    "tags": [
+      "film",
+      "product",
+      "storytelling"
+    ],
+    "palette": {
+      "background": "#121212",
+      "ink": "#F4F2ED",
+      "accent": "#E6AF76",
+      "muted": "#B8B4AE",
+      "rule": "#393939"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "full-bleed visual where justified, sparse contrasting text",
+    "motif": "Cinematic crop and controlled title contrast",
+    "usage": "Use full-bleed visual where justified, sparse contrasting text. Motif: Cinematic crop and controlled title contrast. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "museum-dark",
+    "name": "Museum night",
+    "tags": [
+      "art",
+      "history",
+      "portfolio"
+    ],
+    "palette": {
+      "background": "#232522",
+      "ink": "#F4EFE3",
+      "accent": "#CBB486",
+      "muted": "#C4C1B6",
+      "rule": "#474B43"
+    },
+    "heading_fonts": [
+      "Garamond",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "one exhibit image and precise quiet labels",
+    "motif": "Thin frames, no artificial spotlight gradients",
+    "usage": "Use one exhibit image and precise quiet labels. Motif: Thin frames, no artificial spotlight gradients. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "signal-orange",
+    "name": "Signal orange",
+    "tags": [
+      "engineering",
+      "logistics",
+      "workshop"
+    ],
+    "palette": {
+      "background": "#F5F2EC",
+      "ink": "#252A2C",
+      "accent": "#D44A1B",
+      "muted": "#606768",
+      "rule": "#D9DEDA"
+    },
+    "heading_fonts": [
+      "Arial Black",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "bold section breaks, direct arrows and large process labels",
+    "motif": "Orange anchor and measurement lines; no color-only warnings",
+    "usage": "Use bold section breaks, direct arrows and large process labels. Motif: Orange anchor and measurement lines; no color-only warnings. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "lavender-research",
+    "name": "Lavender research",
+    "tags": [
+      "ml",
+      "research",
+      "education"
+    ],
+    "palette": {
+      "background": "#F4F0FA",
+      "ink": "#27233D",
+      "accent": "#6551A6",
+      "muted": "#635D75",
+      "rule": "#DED7EE"
+    },
+    "heading_fonts": [
+      "IBM Plex Sans",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "balanced chart and qualitative panels with sparse labels",
+    "motif": "Soft accent frames, restrained chart highlight",
+    "usage": "Use matched figure panels with neutral backgrounds, same scale and direct caption labels; separate qualitative images from numerical charts. Keep lavender as a restrained focal accent, not body text unless contrast passes. Include evaluation conditions in a short source strip. Avoid decorative soft-card grids.",
+    "depth": "expanded"
+  },
+  {
+    "id": "cream-serif",
+    "name": "Cream serif",
+    "tags": [
+      "essay",
+      "education",
+      "humanities"
+    ],
+    "palette": {
+      "background": "#F9F3E6",
+      "ink": "#302B22",
+      "accent": "#86603D",
+      "muted": "#746B5E",
+      "rule": "#E6DAC4"
+    },
+    "heading_fonts": [
+      "PT Serif",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "PT Sans",
+      "Arial"
+    ],
+    "composition": "short typographic opening, evidence pages with column rhythm",
+    "motif": "Rule and page number; no simulated book ornaments",
+    "usage": "Use short typographic opening, evidence pages with column rhythm. Motif: Rule and page number; no simulated book ornaments. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "arctic",
+    "name": "Arctic clarity",
+    "tags": [
+      "science",
+      "engineering",
+      "data"
+    ],
+    "palette": {
+      "background": "#F2F8FC",
+      "ink": "#233B4A",
+      "accent": "#286E9A",
+      "muted": "#526A79",
+      "rule": "#D6E7F1"
+    },
+    "heading_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "wide evidence area and simple modular grid",
+    "motif": "Thin cool rules; avoid low contrast blue captions",
+    "usage": "Use wide evidence area and simple modular grid. Motif: Thin cool rules; avoid low contrast blue captions. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "plum",
+    "name": "Plum editorial",
+    "tags": [
+      "culture",
+      "research",
+      "creative"
+    ],
+    "palette": {
+      "background": "#F5EFF3",
+      "ink": "#392A38",
+      "accent": "#963D72",
+      "muted": "#726271",
+      "rule": "#E7D7E2"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "large serif title with offset image and small annotations",
+    "motif": "Plum color block for section openers",
+    "usage": "Use large serif title with offset image and small annotations. Motif: Plum color block for section openers. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "carbon",
+    "name": "Carbon lab",
+    "tags": [
+      "ml",
+      "cv",
+      "engineering",
+      "product"
+    ],
+    "palette": {
+      "background": "#202323",
+      "ink": "#F0F3EF",
+      "accent": "#BBE166",
+      "muted": "#B5BDB5",
+      "rule": "#414842"
+    },
+    "heading_fonts": [
+      "IBM Plex Mono",
+      "Consolas"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "single focal visualization, inset precise annotations",
+    "motif": "Green highlight for actual signal, no fake terminal text",
+    "usage": "Dark technical canvas, use high-contrast type and subtle thin grid only when useful. Large metric and actual diagram, one bright accent for critical path. Distinguish data by shape/line as well as color.",
+    "depth": "expanded"
+  },
+  {
+    "id": "warm-sand",
+    "name": "Warm sand",
+    "tags": [
+      "travel",
+      "hospitality",
+      "education"
+    ],
+    "palette": {
+      "background": "#F8F1E5",
+      "ink": "#3F372B",
+      "accent": "#97653C",
+      "muted": "#736A5B",
+      "rule": "#E7D6BD"
+    },
+    "heading_fonts": [
+      "Georgia",
+      "PT Serif"
+    ],
+    "body_fonts": [
+      "Arial",
+      "Inter"
+    ],
+    "composition": "large documentary imagery, clear short labels",
+    "motif": "Warm ruled caption, no generic decorative maps",
+    "usage": "Use large documentary imagery, clear short labels. Motif: Warm ruled caption, no generic decorative maps. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "blue-whiteprint",
+    "name": "White technical",
+    "tags": [
+      "technical",
+      "research",
+      "engineering"
+    ],
+    "palette": {
+      "background": "#FFFFFF",
+      "ink": "#183049",
+      "accent": "#20569C",
+      "muted": "#5A6D80",
+      "rule": "#DCE7F4"
+    },
+    "heading_fonts": [
+      "IBM Plex Sans",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "precise schematic panel with definition strip and aligned steps",
+    "motif": "Blue linework, explicit units and labels",
+    "usage": "Use aligned input/output panels and a clear left-to-right process; label coordinate frames, tensor shapes and transformations only when known. One blue accent for the changed component. Keep step descriptions under 2 lines; branch only where the process really branches. Reserve a footer for provenance.",
+    "depth": "expanded"
+  },
+  {
+    "id": "modern-memphis",
+    "name": "Modern Memphis",
+    "tags": [
+      "creative",
+      "teaching",
+      "campaign"
+    ],
+    "palette": {
+      "background": "#FBF5E7",
+      "ink": "#28243B",
+      "accent": "#AE3A6B",
+      "muted": "#665F75",
+      "rule": "#E7D9F0"
+    },
+    "heading_fonts": [
+      "Space Grotesk",
+      "Arial"
+    ],
+    "body_fonts": [
+      "Inter",
+      "Arial"
+    ],
+    "composition": "one bold composition, contrast fields and controlled irregularity",
+    "motif": "A few playful geometric accents, not wallpaper",
+    "usage": "Use one bold composition, contrast fields and controlled irregularity. Motif: A few playful geometric accents, not wallpaper. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  },
+  {
+    "id": "quiet-green",
+    "name": "Quiet green",
+    "tags": [
+      "education",
+      "wellbeing",
+      "research"
+    ],
+    "palette": {
+      "background": "#F4F6F0",
+      "ink": "#26382E",
+      "accent": "#52795E",
+      "muted": "#626E64",
+      "rule": "#DFE8DA"
+    },
+    "heading_fonts": [
+      "Noto Serif",
+      "Georgia"
+    ],
+    "body_fonts": [
+      "Noto Sans",
+      "Arial"
+    ],
+    "composition": "balanced whitespace, centered object or editorial split",
+    "motif": "Natural restrained line motifs, no decorative stock imagery",
+    "usage": "Use balanced whitespace, centered object or editorial split. Motif: Natural restrained line motifs, no decorative stock imagery. Match density and topic; check actual fonts and accent text contrast. Do not force motif on evidence-heavy slides."
+  }
+]

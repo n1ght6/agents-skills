@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.log
+*.jsonl
+*.zip
+.DS_Store
+!skills/deep-paraphrase-ru/evals/cases.jsonl

@@ -1,0 +1,5 @@
+interface:
+  display_name: Humanizer RU
+  short_description: Точная русская редактура с сохранением смысла и голоса
+policy:
+  allow_implicit_invocation: false

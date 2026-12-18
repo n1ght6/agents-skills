@@ -1,0 +1,4 @@
+# Timeline layouts
+
+- [Annals](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/timeline/annals/layout.md) — Vertical chronicle. A headline sets the arc, then 4 dated entries descend the stage along a thin vertical spine: year in the mono gutter, node on the spine, event title beside it, and a quiet description column on the right. The final node — today — is enlarged and carries the accent. Reads like the annals page of an annual report.
+- [Meridian](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/timeline/meridian/layout.md) — Horizontal timeline content slide. A full-width track carries 3–5 dated entries alternating above and below the line, each tethered by a short vertical tick — date in mono accent, title in display, one line of description. Optional thumbnail per entry on its outward side.

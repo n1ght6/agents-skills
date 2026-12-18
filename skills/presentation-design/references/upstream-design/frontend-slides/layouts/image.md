@@ -1,0 +1,4 @@
+# Image layouts
+
+- [Plate Caption](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/image/plate-caption/layout.md) — Image-feature content slide. A large framed plate (screenshot, photo, diagram) fills the right 55% of the stage; the left column carries a figure number, kicker, title, and reading — museum-label grammar. Without an image, the plate holds the system's texture and an oversized keyword.
+- [Triptych](https://github.com/dreamid27/frontend-slides/blob/20dead484a56ddef4c738e1504035f331a3f262d/layout-presets/image/triptych/layout.md) — Three-panel image wall. An editorial header band holds kicker, headline, and the optional brand mark; below it, three equal portrait-orientation image panels run full bleed to the bottom edge, separated by thin surface gaps, each carrying a mono figure-caption chip at its lower-left corner. One panel may be declared the key panel and gets the accent caption.

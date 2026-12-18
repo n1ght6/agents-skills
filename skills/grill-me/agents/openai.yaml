@@ -1,0 +1,6 @@
+interface:
+  display_name: Grill Me
+  short_description: Critique ideas or work through a decision interview
+  default_prompt: Use $grill-me to interview me about this idea and its key assumptions.
+policy:
+  allow_implicit_invocation: false

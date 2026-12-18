@@ -1,0 +1,6 @@
+interface:
+  display_name: English Prose
+  short_description: Tighten English prose while preserving meaning
+  default_prompt: Use $prose-unslop to improve this material and verify the changes.
+policy:
+  allow_implicit_invocation: false
