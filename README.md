@@ -22,3 +22,5 @@
 [Исследования](SOURCES.md) · [Реестр лицензий](licenses/REPOSITORIES_LICENSE_AUDIT.md) · [Порядок публикации](skills/skill-maintenance/SKILL.md#public-skills-repository-updates)
 
 [MIT для собственных вкладов](LICENSE) · [Сторонние лицензии](THIRD_PARTY_NOTICES.md) · [До публикации](TODO.md). В исходном локальном репозитории выпуск готовится в public и отправляется в main на GitHub.
+
+[AutoFA и проверка работы агентов — результаты пилота и рекомендации](examples/autofa.md)

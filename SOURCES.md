@@ -815,3 +815,7 @@ Commit: [`4e598ecfd221ff41e62027556e5fe34de8f8e1ff`](https://github.com/blisse-c
 ## Проверка 2026-12-18
 
 [Ревизии, источники и результаты сравнения](licenses/AUDIT.md). Проверены также [Apache 2.0 §4](https://www.apache.org/licenses/LICENSE-2.0#redistribution) и [MIT](https://opensource.org/license/mit). Статус исторических записей уточняется отчётом по текущей поставке.
+
+## 2026-12-19 · Анализ работы агентов
+
+[AutoFA](https://github.com/NVIDIA/AutoFA/tree/1a9ed0615a1332d5e04207470510a020c60cd4c6) изучен в отдельном пилоте. [Методика и агрегаты](examples/autofa.md) — собственное исследование. Код и данные трасс не импортированы.
